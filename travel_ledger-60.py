@@ -1,0 +1,15 @@
+# === Stage 60: Добавь финальную справку по командам и примеры использования ===
+# Project: TravelLedger
+print("TravelLedger — справочник команд")
+print("=" * 40)
+print("travel add route --name 'Париж' --days 5")
+print("travel add booking --route Париж --hotel 'Ritz' --cost 500 --nights 3")
+print("travel add budget --route Париж --total 3000")
+print("travel add doc --route Париж --name 'паспорт' --type 'id'")
+print("travel routes --format table")
+print("travel bookings --route Париж --format table")
+print("travel budget --route Париж --format table")
+print("travel docs --route Париж --format table")
+print("travel plan --route Париж --format text")
+print("travel summary --format text")
+print("travel help")
